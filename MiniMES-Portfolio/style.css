@@ -104,6 +104,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .button-primary:hover { border-color: #7de1ef; background: #7de1ef; }
 .button-quiet { color: #e4edf5; }
 .button-quiet:hover { border-color: #7db8e8; background: rgba(255,255,255,.07); }
+.deployment-notice { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin-top: 15px; }
+.deployment-status { display: inline-flex; align-items: center; gap: 7px; color: #b6c8d8; font-size: .73rem; font-weight: 750; }
+.deployment-status i { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
+.deployment-link-placeholder { min-height: 32px; display: inline-flex; align-items: center; padding: 0 10px; border: 1px dashed rgba(181, 207, 230, .34); border-radius: 5px; color: #91a8bd; font-size: .72rem; }
 .hero-meta { display: flex; flex-wrap: wrap; gap: 9px 22px; margin-top: 36px; padding-top: 17px; border-top: 1px solid rgba(210, 230, 245, .12); color: #9db1c5; font-size: .71rem; }
 .hero-meta b { margin-right: 5px; color: #62cfe3; font-size: .67rem; }
 
